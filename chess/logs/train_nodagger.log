@@ -1,0 +1,58 @@
+initial 32000 pos 703414 rows
+stu2k_nodagger: budget 2048 H=35 weak=False train_pos=28840 val=3160
+PST argmax val: {'agree_pct': 38.64, 'regret_cp': 78.7, 'npos': 3160}
+greedy argmax val: {'agree_pct': 42.56, 'regret_cp': 88.0, 'npos': 3160}
+  ep 0 loss 2.4925 val agree 45.54% regret 23.7cp
+  ep 1 loss 2.3466 val agree 45.89% regret 22.6cp
+  ep 2 loss 2.3327 val agree 46.36% regret 22.0cp
+  ep 3 loss 2.3255 val agree 46.11% regret 21.8cp
+  ep 4 loss 2.3216 val agree 46.04% regret 21.9cp
+  ep 5 loss 2.3188 val agree 46.2% regret 20.5cp
+  ep 6 loss 2.3161 val agree 46.42% regret 20.6cp
+  ep 7 loss 2.3144 val agree 46.01% regret 21.3cp
+  ep 8 loss 2.3119 val agree 45.82% regret 21.3cp
+  ep 9 loss 2.3107 val agree 46.08% regret 20.9cp
+  ep 10 loss 2.3094 val agree 46.3% regret 20.3cp
+  ep 11 loss 2.3083 val agree 45.47% regret 20.9cp
+  ep 12 loss 2.3069 val agree 46.9% regret 19.5cp
+  ep 13 loss 2.3061 val agree 46.39% regret 19.8cp
+  ep 14 loss 2.3060 val agree 46.65% regret 20.0cp
+  ep 15 loss 2.3058 val agree 46.96% regret 19.5cp
+  ep 16 loss 2.3054 val agree 46.84% regret 19.8cp
+  ep 17 loss 2.3049 val agree 47.25% regret 19.5cp
+  ep 18 loss 2.3045 val agree 47.28% regret 19.5cp
+  ep 19 loss 2.3037 val agree 47.34% regret 19.3cp
+  ep 20 loss 2.3039 val agree 47.12% regret 19.5cp
+  ep 21 loss 2.3033 val agree 47.25% regret 19.6cp
+  ep 22 loss 2.3033 val agree 47.44% regret 19.3cp
+  ep 23 loss 2.3031 val agree 47.28% regret 19.3cp
+  ep 24 loss 2.3036 val agree 47.22% regret 19.4cp
+{
+ "name": "stu2k_nodagger",
+ "budget": 2048,
+ "weak": false,
+ "no_dagger": true,
+ "initial_frac": 1.0,
+ "train_positions": 28840,
+ "val_positions": 3160,
+ "best_epoch": 22,
+ "val_float": {
+  "agree_pct": 47.44,
+  "top3_pct": 70.57,
+  "regret_cp": 19.3,
+  "npos": 3160
+ },
+ "val_int8": {
+  "agree_pct": 47.44,
+  "top3_pct": 70.66,
+  "regret_cp": 19.4,
+  "npos": 3160
+ },
+ "seconds": 104.7,
+ "int8_path": "/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k_nodagger.int8",
+ "int8_bytes": 2011,
+ "float_path": "/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k_nodagger.float",
+ "float_bytes": 7980,
+ "nparams": 1995,
+ "H": 35
+}

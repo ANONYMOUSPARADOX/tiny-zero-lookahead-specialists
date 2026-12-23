@@ -1,0 +1,17 @@
+{
+ "matches": [
+  {
+   "A": "tdepth:3",
+   "B": "base:pst",
+   "games": 40,
+   "W": 40,
+   "D": 0,
+   "L": 0,
+   "score_pct": 100.0,
+   "elo_diff_A_minus_B": null,
+   "avg_plies": 38.8,
+   "seconds": 71.2
+  }
+ ],
+ "tactics": {}
+}

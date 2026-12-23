@@ -1,0 +1,1099 @@
+{
+ "protocol": "color-swapped pairs, random 4-ply openings, seed 12345, harness make_opening(seed+1000003*pair) as in hex2.c (HEX.md text says 12345+pair; code used for comparability, tiny0 check reproduced 15-25 exactly)",
+ "teacher": "tinyS depth 4, 16 root candidates, alpha-window pass plus re-search alpha=best-1.2 for competitive candidates",
+ "student": "zero lookahead, argmax over legal moves of MLP(tanh, 1 hidden layer) on 40 per-move structural features, optional 378 pattern table",
+ "data": {
+  "init_positions": 27307,
+  "dagger_positions": 7000,
+  "total_positions": 34307,
+  "init_sources": "tinyS vs tinyS 40%, tinyS vs rave750 30%, tiny0 vs rave750 10%, tinyS vs tiny0 10%, rave750 vs tiny0 10% of games, random openings 0-8 plies, 8% epsilon-random, positions with >=12 empties labeled",
+  "dagger": "interim h39pat student (trained on 4841 init positions) vs rave750/tinyS alternating, colours alternating, 5% epsilon, 7000 positions labeled",
+  "note": "initial target was 30000 init positions; stopped at 27307 under CPU contention, total labeled 34307"
+ },
+ "training": "numpy Adam, CE over legal moves, 0.5 hard + 0.5 soft (teacher candidate scores, T=0.35), 7 epochs, batch 768 positions, lr 0.01 cosine-ish decay, wd 1e-4, val = gid%10==9",
+ "size_accounting": "INT8 bytes = weights+biases+pattern at 1B each + 4 float16 scales (8B). Float = 4B/param. Feature scales fixed in code, not learned.",
+ "structural_baseline_val_agreement": 0.4272,
+ "variants": {
+  "stu_h18": {
+   "name": "stu_h18",
+   "H": 18,
+   "pat": false,
+   "residual": 0.0,
+   "param_count": 757,
+   "int8_param_bytes": 765,
+   "float_param_bytes": 3028,
+   "positions": 34307,
+   "val_agree": 0.5923664122137404,
+   "val_ce": 1.4370753071326337,
+   "quant_val_agree": 0.59206106870229,
+   "quant_val_ce": 1.4380461668058206,
+   "epochs": 7,
+   "soft_alpha": 0.5,
+   "temp": 0.35,
+   "history": [
+    {
+     "epoch": 0,
+     "val_agree": 0.5563,
+     "val_ce": 1.6769,
+     "train_agree": 0.505
+    },
+    {
+     "epoch": 2,
+     "val_agree": 0.5841,
+     "val_ce": 1.5218,
+     "train_agree": 0.555
+    },
+    {
+     "epoch": 4,
+     "val_agree": 0.5899,
+     "val_ce": 1.46,
+     "train_agree": 0.5713
+    },
+    {
+     "epoch": 6,
+     "val_agree": 0.5924,
+     "val_ce": 1.4371,
+     "train_agree": 0.5735
+    }
+   ],
+   "train_seconds": 19.2,
+   "data": [
+    "data/final/init1.bin",
+    "data/final/init2.bin",
+    "data/final/init3.bin",
+    "data/final/init4.bin",
+    "data/final/dagger1.bin",
+    "data/final/dagger2.bin"
+   ]
+  },
+  "stu_h186pat": {
+   "name": "stu_h186pat",
+   "H": 186,
+   "pat": true,
+   "residual": 0.0,
+   "param_count": 8191,
+   "int8_param_bytes": 8199,
+   "float_param_bytes": 32764,
+   "positions": 34307,
+   "val_agree": 0.6305343511450382,
+   "val_ce": 1.3025123002146946,
+   "quant_val_agree": 0.6302290076335878,
+   "quant_val_ce": 1.302523854961832,
+   "epochs": 7,
+   "soft_alpha": 0.5,
+   "temp": 0.35,
+   "history": [
+    {
+     "epoch": 0,
+     "val_agree": 0.5982,
+     "val_ce": 1.466,
+     "train_agree": 0.5787
+    },
+    {
+     "epoch": 2,
+     "val_agree": 0.6144,
+     "val_ce": 1.3617,
+     "train_agree": 0.6052
+    },
+    {
+     "epoch": 4,
+     "val_agree": 0.6253,
+     "val_ce": 1.3308,
+     "train_agree": 0.6168
+    },
+    {
+     "epoch": 6,
+     "val_agree": 0.6305,
+     "val_ce": 1.3025,
+     "train_agree": 0.6218
+    }
+   ],
+   "train_seconds": 192.4,
+   "data": [
+    "data/final/init1.bin",
+    "data/final/init2.bin",
+    "data/final/init3.bin",
+    "data/final/init4.bin",
+    "data/final/dagger1.bin",
+    "data/final/dagger2.bin"
+   ]
+  },
+  "stu_h195": {
+   "name": "stu_h195",
+   "H": 195,
+   "pat": false,
+   "residual": 0.0,
+   "param_count": 8191,
+   "int8_param_bytes": 8199,
+   "float_param_bytes": 32764,
+   "positions": 34307,
+   "val_agree": 0.6268702290076336,
+   "val_ce": 1.3409318717199428,
+   "quant_val_agree": 0.6268702290076336,
+   "quant_val_ce": 1.3398584357108778,
+   "epochs": 7,
+   "soft_alpha": 0.5,
+   "temp": 0.35,
+   "history": [
+    {
+     "epoch": 0,
+     "val_agree": 0.5838,
+     "val_ce": 1.4943,
+     "train_agree": 0.555
+    },
+    {
+     "epoch": 2,
+     "val_agree": 0.6085,
+     "val_ce": 1.4077,
+     "train_agree": 0.5978
+    },
+    {
+     "epoch": 4,
+     "val_agree": 0.6238,
+     "val_ce": 1.3682,
+     "train_agree": 0.6108
+    },
+    {
+     "epoch": 6,
+     "val_agree": 0.6269,
+     "val_ce": 1.3409,
+     "train_agree": 0.618
+    }
+   ],
+   "train_seconds": 213.4,
+   "data": [
+    "data/final/init1.bin",
+    "data/final/init2.bin",
+    "data/final/init3.bin",
+    "data/final/init4.bin",
+    "data/final/dagger1.bin",
+    "data/final/dagger2.bin"
+   ]
+  },
+  "stu_h39pat": {
+   "name": "stu_h39pat",
+   "H": 39,
+   "pat": true,
+   "residual": 0.0,
+   "param_count": 2017,
+   "int8_param_bytes": 2025,
+   "float_param_bytes": 8068,
+   "positions": 34307,
+   "val_agree": 0.6146564885496183,
+   "val_ce": 1.3616132663406488,
+   "quant_val_agree": 0.6143511450381679,
+   "quant_val_ce": 1.3598915344704199,
+   "epochs": 7,
+   "soft_alpha": 0.5,
+   "temp": 0.35,
+   "history": [
+    {
+     "epoch": 0,
+     "val_agree": 0.5933,
+     "val_ce": 1.5214,
+     "train_agree": 0.549
+    },
+    {
+     "epoch": 2,
+     "val_agree": 0.5942,
+     "val_ce": 1.4199,
+     "train_agree": 0.5847
+    },
+    {
+     "epoch": 4,
+     "val_agree": 0.6089,
+     "val_ce": 1.3733,
+     "train_agree": 0.599
+    },
+    {
+     "epoch": 6,
+     "val_agree": 0.6147,
+     "val_ce": 1.3616,
+     "train_agree": 0.603
+    }
+   ],
+   "train_seconds": 32.5,
+   "data": [
+    "data/final/init1.bin",
+    "data/final/init2.bin",
+    "data/final/init3.bin",
+    "data/final/init4.bin",
+    "data/final/dagger1.bin",
+    "data/final/dagger2.bin"
+   ]
+  },
+  "stu_h39pat_initonly": {
+   "name": "stu_h39pat_initonly",
+   "H": 39,
+   "pat": true,
+   "residual": 0.0,
+   "param_count": 2017,
+   "int8_param_bytes": 2025,
+   "float_param_bytes": 8068,
+   "positions": 27307,
+   "val_agree": 0.6101629169899146,
+   "val_ce": 1.3818123094604586,
+   "quant_val_agree": 0.6101629169899146,
+   "quant_val_ce": 1.3814829374302997,
+   "epochs": 7,
+   "soft_alpha": 0.5,
+   "temp": 0.35,
+   "history": [
+    {
+     "epoch": 0,
+     "val_agree": 0.5768,
+     "val_ce": 1.5861,
+     "train_agree": 0.537
+    },
+    {
+     "epoch": 2,
+     "val_agree": 0.5958,
+     "val_ce": 1.4482,
+     "train_agree": 0.5803
+    },
+    {
+     "epoch": 4,
+     "val_agree": 0.597,
+     "val_ce": 1.4049,
+     "train_agree": 0.5917
+    },
+    {
+     "epoch": 6,
+     "val_agree": 0.6102,
+     "val_ce": 1.3818,
+     "train_agree": 0.5978
+    }
+   ],
+   "train_seconds": 25.9,
+   "data": [
+    "data/final/init1.bin",
+    "data/final/init2.bin",
+    "data/final/init3.bin",
+    "data/final/init4.bin"
+   ]
+  },
+  "stu_h48": {
+   "name": "stu_h48",
+   "H": 48,
+   "pat": false,
+   "residual": 0.0,
+   "param_count": 2017,
+   "int8_param_bytes": 2025,
+   "float_param_bytes": 8068,
+   "positions": 34307,
+   "val_agree": 0.6119083969465648,
+   "val_ce": 1.3957721552958016,
+   "quant_val_agree": 0.6125190839694656,
+   "quant_val_ce": 1.3958521066913168,
+   "epochs": 7,
+   "soft_alpha": 0.5,
+   "temp": 0.35,
+   "history": [
+    {
+     "epoch": 0,
+     "val_agree": 0.5786,
+     "val_ce": 1.5633,
+     "train_agree": 0.5295
+    },
+    {
+     "epoch": 2,
+     "val_agree": 0.5878,
+     "val_ce": 1.4575,
+     "train_agree": 0.5705
+    },
+    {
+     "epoch": 4,
+     "val_agree": 0.6043,
+     "val_ce": 1.4126,
+     "train_agree": 0.5873
+    },
+    {
+     "epoch": 6,
+     "val_agree": 0.6119,
+     "val_ce": 1.3958,
+     "train_agree": 0.593
+    }
+   ],
+   "train_seconds": 39.1,
+   "data": [
+    "data/final/init1.bin",
+    "data/final/init2.bin",
+    "data/final/init3.bin",
+    "data/final/init4.bin",
+    "data/final/dagger1.bin",
+    "data/final/dagger2.bin"
+   ]
+  },
+  "stu_h9pat": {
+   "name": "stu_h9pat",
+   "H": 9,
+   "pat": true,
+   "residual": 0.0,
+   "param_count": 757,
+   "int8_param_bytes": 765,
+   "float_param_bytes": 3028,
+   "positions": 34307,
+   "val_agree": 0.5880916030534351,
+   "val_ce": 1.4283346254770992,
+   "quant_val_agree": 0.5874809160305343,
+   "quant_val_ce": 1.4280091543416031,
+   "epochs": 7,
+   "soft_alpha": 0.5,
+   "temp": 0.35,
+   "history": [
+    {
+     "epoch": 0,
+     "val_agree": 0.5679,
+     "val_ce": 1.6621,
+     "train_agree": 0.5152
+    },
+    {
+     "epoch": 2,
+     "val_agree": 0.5893,
+     "val_ce": 1.5094,
+     "train_agree": 0.5677
+    },
+    {
+     "epoch": 4,
+     "val_agree": 0.5853,
+     "val_ce": 1.4582,
+     "train_agree": 0.5817
+    },
+    {
+     "epoch": 6,
+     "val_agree": 0.5881,
+     "val_ce": 1.4283,
+     "train_agree": 0.586
+    }
+   ],
+   "train_seconds": 12.5,
+   "data": [
+    "data/final/init1.bin",
+    "data/final/init2.bin",
+    "data/final/init3.bin",
+    "data/final/init4.bin",
+    "data/final/dagger1.bin",
+    "data/final/dagger2.bin"
+   ]
+  },
+  "weights/interim_h39pat.json": {
+   "H": 39,
+   "pat": true,
+   "residual": 0.0,
+   "param_count": 2017,
+   "int8_param_bytes": 2025,
+   "float_param_bytes": 8068,
+   "positions": 4841,
+   "val_agree": 0.5765765765765766,
+   "val_ce": 1.573954539256053,
+   "quant_val_agree": 0.581081081081081,
+   "quant_val_ce": 1.5745610417546452,
+   "epochs": 10,
+   "soft_alpha": 0.5,
+   "temp": 0.35,
+   "wd": 0.0001,
+   "lr": 0.01,
+   "history": [
+    {
+     "epoch": 0,
+     "val_agree": 0.4932,
+     "val_ce": 2.3256,
+     "train_agree": 0.453
+    },
+    {
+     "epoch": 2,
+     "val_agree": 0.5473,
+     "val_ce": 1.7414,
+     "train_agree": 0.5232
+    },
+    {
+     "epoch": 4,
+     "val_agree": 0.5766,
+     "val_ce": 1.6237,
+     "train_agree": 0.5505
+    },
+    {
+     "epoch": 6,
+     "val_agree": 0.5923,
+     "val_ce": 1.6061,
+     "train_agree": 0.563
+    },
+    {
+     "epoch": 8,
+     "val_agree": 0.5811,
+     "val_ce": 1.5816,
+     "train_agree": 0.57
+    },
+    {
+     "epoch": 9,
+     "val_agree": 0.5766,
+     "val_ce": 1.574,
+     "train_agree": 0.5723
+    }
+   ],
+   "train_seconds": 62.4,
+   "quant": {
+    "scales": [
+     0.007404327392578125,
+     0.0024662017822265625,
+     0.00467681884765625,
+     0.003986358642578125
+    ]
+   }
+  },
+  "weights/interim_h48.json": {
+   "H": 48,
+   "pat": false,
+   "residual": 0.0,
+   "param_count": 2017,
+   "int8_param_bytes": 2025,
+   "float_param_bytes": 8068,
+   "positions": 4841,
+   "val_agree": 0.5653153153153153,
+   "val_ce": 1.586163769971143,
+   "quant_val_agree": 0.5653153153153153,
+   "quant_val_ce": 1.5861054841462556,
+   "epochs": 10,
+   "soft_alpha": 0.5,
+   "temp": 0.35,
+   "wd": 0.0001,
+   "lr": 0.01,
+   "history": [
+    {
+     "epoch": 0,
+     "val_agree": 0.4955,
+     "val_ce": 2.0817,
+     "train_agree": 0.4688
+    },
+    {
+     "epoch": 2,
+     "val_agree": 0.5428,
+     "val_ce": 1.7394,
+     "train_agree": 0.5035
+    },
+    {
+     "epoch": 4,
+     "val_agree": 0.5586,
+     "val_ce": 1.6454,
+     "train_agree": 0.529
+    },
+    {
+     "epoch": 6,
+     "val_agree": 0.5608,
+     "val_ce": 1.6161,
+     "train_agree": 0.5375
+    },
+    {
+     "epoch": 8,
+     "val_agree": 0.5631,
+     "val_ce": 1.5951,
+     "train_agree": 0.5527
+    },
+    {
+     "epoch": 9,
+     "val_agree": 0.5653,
+     "val_ce": 1.5862,
+     "train_agree": 0.5537
+    }
+   ],
+   "train_seconds": 75.1,
+   "quant": {
+    "scales": [
+     0.006786346435546875,
+     0.0026760101318359375,
+     0.004650115966796875,
+     1.0
+    ]
+   }
+  },
+  "weights/interim_h48res.json": {
+   "H": 48,
+   "pat": false,
+   "residual": 1.0,
+   "param_count": 2017,
+   "int8_param_bytes": 2025,
+   "float_param_bytes": 8068,
+   "positions": 4841,
+   "val_agree": 0.5608108108108109,
+   "val_ce": 1.584939767648508,
+   "quant_val_agree": 0.5585585585585585,
+   "quant_val_ce": 1.585194630665822,
+   "epochs": 10,
+   "soft_alpha": 0.5,
+   "temp": 0.35,
+   "wd": 0.0001,
+   "lr": 0.01,
+   "history": [
+    {
+     "epoch": 0,
+     "val_agree": 0.5158,
+     "val_ce": 1.8981,
+     "train_agree": 0.4805
+    },
+    {
+     "epoch": 2,
+     "val_agree": 0.545,
+     "val_ce": 1.6759,
+     "train_agree": 0.5172
+    },
+    {
+     "epoch": 4,
+     "val_agree": 0.5586,
+     "val_ce": 1.6438,
+     "train_agree": 0.5295
+    },
+    {
+     "epoch": 6,
+     "val_agree": 0.5586,
+     "val_ce": 1.6183,
+     "train_agree": 0.5447
+    },
+    {
+     "epoch": 8,
+     "val_agree": 0.5653,
+     "val_ce": 1.5934,
+     "train_agree": 0.554
+    },
+    {
+     "epoch": 9,
+     "val_agree": 0.5608,
+     "val_ce": 1.5849,
+     "train_agree": 0.5565
+    }
+   ],
+   "train_seconds": 80.1,
+   "quant": {
+    "scales": [
+     0.007175445556640625,
+     0.0027256011962890625,
+     0.005008697509765625,
+     1.0
+    ]
+   }
+  }
+ },
+ "benchmarks": {
+  "h39pat_vs_rave750": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 20,
+   "games": 40,
+   "a_wins": 32,
+   "b_wins": 8,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 41.59,
+   "ms_b_per_game": 43.83,
+   "avg_plies": 27.0,
+   "name": "h39pat_vs_rave750",
+   "stu_file": "weights/stu_h39pat.bin",
+   "wall_seconds": 3.4,
+   "wilson95": [
+    0.652,
+    0.895
+   ]
+  },
+  "h39pat_vs_rave2000": {
+   "a": "stu",
+   "b": "rave2000",
+   "pairs": 20,
+   "games": 40,
+   "a_wins": 29,
+   "b_wins": 11,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 38.43,
+   "ms_b_per_game": 137.89,
+   "avg_plies": 28.2,
+   "name": "h39pat_vs_rave2000",
+   "stu_file": "weights/stu_h39pat.bin",
+   "wall_seconds": 7.1,
+   "wilson95": [
+    0.572,
+    0.839
+   ]
+  },
+  "h39pat_vs_tiny0": {
+   "a": "stu",
+   "b": "tiny0",
+   "pairs": 20,
+   "games": 40,
+   "a_wins": 34,
+   "b_wins": 6,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 30.85,
+   "ms_b_per_game": 29.17,
+   "avg_plies": 23.7,
+   "name": "h39pat_vs_tiny0",
+   "stu_file": "weights/stu_h39pat.bin",
+   "wall_seconds": 2.4,
+   "wilson95": [
+    0.709,
+    0.929
+   ]
+  },
+  "h186pat_vs_rave750": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 20,
+   "games": 40,
+   "a_wins": 33,
+   "b_wins": 7,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 51.77,
+   "ms_b_per_game": 47.66,
+   "avg_plies": 27.3,
+   "name": "h186pat_vs_rave750",
+   "stu_file": "weights/stu_h186pat.bin",
+   "wall_seconds": 4.0,
+   "wilson95": [
+    0.68,
+    0.913
+   ]
+  },
+  "h186pat_vs_rave2000": {
+   "a": "stu",
+   "b": "rave2000",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 14,
+   "b_wins": 6,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 57.71,
+   "ms_b_per_game": 164.47,
+   "avg_plies": 32.7,
+   "name": "h186pat_vs_rave2000",
+   "stu_file": "weights/stu_h186pat.bin",
+   "wall_seconds": 4.4,
+   "wilson95": [
+    0.481,
+    0.855
+   ]
+  },
+  "h9pat_vs_rave750": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 20,
+   "games": 40,
+   "a_wins": 28,
+   "b_wins": 12,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 34.99,
+   "ms_b_per_game": 44.0,
+   "avg_plies": 26.3,
+   "name": "h9pat_vs_rave750",
+   "stu_file": "weights/stu_h9pat.bin",
+   "wall_seconds": 3.2,
+   "wilson95": [
+    0.546,
+    0.819
+   ]
+  },
+  "h9pat_vs_rave2000": {
+   "a": "stu",
+   "b": "rave2000",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 12,
+   "b_wins": 8,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 32.93,
+   "ms_b_per_game": 137.73,
+   "avg_plies": 27.2,
+   "name": "h9pat_vs_rave2000",
+   "stu_file": "weights/stu_h9pat.bin",
+   "wall_seconds": 3.4,
+   "wilson95": [
+    0.387,
+    0.781
+   ]
+  },
+  "h18_vs_rave750": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 7,
+   "b_wins": 13,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 37.07,
+   "ms_b_per_game": 58.7,
+   "avg_plies": 31.1,
+   "name": "h18_vs_rave750",
+   "stu_file": "weights/stu_h18.bin",
+   "wall_seconds": 1.9,
+   "wilson95": [
+    0.181,
+    0.567
+   ]
+  },
+  "h48_vs_rave750": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 13,
+   "b_wins": 7,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 42.29,
+   "ms_b_per_game": 58.4,
+   "avg_plies": 32.5,
+   "name": "h48_vs_rave750",
+   "stu_file": "weights/stu_h48.bin",
+   "wall_seconds": 2.0,
+   "wilson95": [
+    0.433,
+    0.819
+   ]
+  },
+  "h39pat_q_vs_rave750": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 20,
+   "games": 40,
+   "a_wins": 32,
+   "b_wins": 8,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 34.31,
+   "ms_b_per_game": 49.49,
+   "avg_plies": 27.0,
+   "name": "h39pat_q_vs_rave750",
+   "stu_file": "weights/stu_h39pat_q.bin",
+   "wall_seconds": 3.4,
+   "wilson95": [
+    0.652,
+    0.895
+   ]
+  },
+  "h186pat_vs_tiny0": {
+   "a": "stu",
+   "b": "tiny0",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 16,
+   "b_wins": 4,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 48.7,
+   "ms_b_per_game": 31.24,
+   "avg_plies": 24.4,
+   "name": "h186pat_vs_tiny0",
+   "stu_file": "weights/stu_h186pat.bin",
+   "wall_seconds": 1.6,
+   "wilson95": [
+    0.584,
+    0.919
+   ]
+  },
+  "h9pat_vs_tiny0": {
+   "a": "stu",
+   "b": "tiny0",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 17,
+   "b_wins": 3,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 29.64,
+   "ms_b_per_game": 30.43,
+   "avg_plies": 24.4,
+   "name": "h9pat_vs_tiny0",
+   "stu_file": "weights/stu_h9pat.bin",
+   "wall_seconds": 1.2,
+   "wilson95": [
+    0.64,
+    0.948
+   ]
+  },
+  "h195_vs_rave750": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 13,
+   "b_wins": 7,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 39.64,
+   "ms_b_per_game": 38.84,
+   "avg_plies": 30.1,
+   "name": "h195_vs_rave750",
+   "stu_file": "weights/stu_h195.bin",
+   "wall_seconds": 1.6,
+   "wilson95": [
+    0.433,
+    0.819
+   ]
+  },
+  "h39pat_initonly_vs_rave750_sel": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 13,
+   "b_wins": 7,
+   "opening_plies": 4,
+   "seed": 999,
+   "ms_a_per_game": 26.45,
+   "ms_b_per_game": 33.12,
+   "avg_plies": 25.4,
+   "name": "h39pat_initonly_vs_rave750_sel",
+   "stu_file": "weights/stu_h39pat_initonly.bin",
+   "wall_seconds": 1.2,
+   "wilson95": [
+    0.433,
+    0.819
+   ]
+  },
+  "h39pat_initonly_vs_rave750": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 20,
+   "games": 40,
+   "a_wins": 28,
+   "b_wins": 12,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 24.63,
+   "ms_b_per_game": 32.12,
+   "avg_plies": 25.2,
+   "name": "h39pat_initonly_vs_rave750",
+   "stu_file": "weights/stu_h39pat_initonly.bin",
+   "wall_seconds": 2.3,
+   "wilson95": [
+    0.546,
+    0.819
+   ]
+  },
+  "h39pat_vs_rave750_sel": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 14,
+   "b_wins": 6,
+   "opening_plies": 4,
+   "seed": 999,
+   "ms_a_per_game": 26.5,
+   "ms_b_per_game": 33.68,
+   "avg_plies": 26.5,
+   "name": "h39pat_vs_rave750_sel",
+   "stu_file": "weights/stu_h39pat.bin",
+   "wall_seconds": 1.2,
+   "wilson95": [
+    0.481,
+    0.855
+   ]
+  },
+  "h186pat_vs_rave2000_40": {
+   "a": "stu",
+   "b": "rave2000",
+   "pairs": 20,
+   "games": 40,
+   "a_wins": 26,
+   "b_wins": 14,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 37.84,
+   "ms_b_per_game": 98.55,
+   "avg_plies": 28.6,
+   "name": "h186pat_vs_rave2000_40",
+   "stu_file": "weights/stu_h186pat.bin",
+   "wall_seconds": 5.5,
+   "wilson95": [
+    0.495,
+    0.779
+   ]
+  },
+  "h9pat_vs_rave2000_40": {
+   "a": "stu",
+   "b": "rave2000",
+   "pairs": 20,
+   "games": 40,
+   "a_wins": 21,
+   "b_wins": 19,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 24.06,
+   "ms_b_per_game": 90.86,
+   "avg_plies": 26.6,
+   "name": "h9pat_vs_rave2000_40",
+   "stu_file": "weights/stu_h9pat.bin",
+   "wall_seconds": 4.6,
+   "wilson95": [
+    0.375,
+    0.671
+   ]
+  },
+  "tiny0_vs_rave750_check": {
+   "a": "tiny0",
+   "b": "rave750",
+   "pairs": 20,
+   "games": 40,
+   "a_wins": 15,
+   "b_wins": 25,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 22.96,
+   "ms_b_per_game": 32.94,
+   "avg_plies": 25.3,
+   "name": "tiny0_vs_rave750_check",
+   "stu_file": null,
+   "wall_seconds": 2.2,
+   "wilson95": [
+    0.242,
+    0.53
+   ]
+  },
+  "h39pat_q_vs_rave2000": {
+   "a": "stu",
+   "b": "rave2000",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 16,
+   "b_wins": 4,
+   "opening_plies": 4,
+   "seed": 12345,
+   "ms_a_per_game": 29.14,
+   "ms_b_per_game": 102.85,
+   "avg_plies": 29.8,
+   "name": "h39pat_q_vs_rave2000",
+   "stu_file": "weights/stu_h39pat_q.bin",
+   "wall_seconds": 2.6,
+   "wilson95": [
+    0.584,
+    0.919
+   ]
+  }
+ },
+ "selection_seed999": {
+  "sel_h39pat_rave750": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 14,
+   "b_wins": 6,
+   "opening_plies": 4,
+   "seed": 999,
+   "ms_a_per_game": 31.64,
+   "ms_b_per_game": 49.97,
+   "avg_plies": 26.5,
+   "name": "sel_h39pat_rave750",
+   "stu_file": "weights/stu_h39pat.bin",
+   "wall_seconds": 1.7,
+   "wilson95": [
+    0.481,
+    0.855
+   ]
+  },
+  "sel_h186pat_rave750": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 13,
+   "b_wins": 7,
+   "opening_plies": 4,
+   "seed": 999,
+   "ms_a_per_game": 51.31,
+   "ms_b_per_game": 44.69,
+   "avg_plies": 26.2,
+   "name": "sel_h186pat_rave750",
+   "stu_file": "weights/stu_h186pat.bin",
+   "wall_seconds": 1.9,
+   "wilson95": [
+    0.433,
+    0.819
+   ]
+  },
+  "sel_h9pat_rave750": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 12,
+   "b_wins": 8,
+   "opening_plies": 4,
+   "seed": 999,
+   "ms_a_per_game": 35.51,
+   "ms_b_per_game": 38.25,
+   "avg_plies": 24.8,
+   "name": "sel_h9pat_rave750",
+   "stu_file": "weights/stu_h9pat.bin",
+   "wall_seconds": 1.5,
+   "wilson95": [
+    0.387,
+    0.781
+   ]
+  },
+  "sel_h48_rave750": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 14,
+   "b_wins": 6,
+   "opening_plies": 4,
+   "seed": 999,
+   "ms_a_per_game": 39.01,
+   "ms_b_per_game": 48.51,
+   "avg_plies": 27.3,
+   "name": "sel_h48_rave750",
+   "stu_file": "weights/stu_h48.bin",
+   "wall_seconds": 1.8,
+   "wilson95": [
+    0.481,
+    0.855
+   ]
+  },
+  "sel_h18_rave750": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 14,
+   "b_wins": 6,
+   "opening_plies": 4,
+   "seed": 999,
+   "ms_a_per_game": 33.65,
+   "ms_b_per_game": 42.33,
+   "avg_plies": 24.8,
+   "name": "sel_h18_rave750",
+   "stu_file": "weights/stu_h18.bin",
+   "wall_seconds": 1.5,
+   "wilson95": [
+    0.481,
+    0.855
+   ]
+  },
+  "sel_h39pat_q_rave750": {
+   "a": "stu",
+   "b": "rave750",
+   "pairs": 10,
+   "games": 20,
+   "a_wins": 14,
+   "b_wins": 6,
+   "opening_plies": 4,
+   "seed": 999,
+   "ms_a_per_game": 42.27,
+   "ms_b_per_game": 42.78,
+   "avg_plies": 26.5,
+   "name": "sel_h39pat_q_rave750",
+   "stu_file": "weights/stu_h39pat_q.bin",
+   "wall_seconds": 1.7,
+   "wilson95": [
+    0.481,
+    0.855
+   ]
+  }
+ }
+}

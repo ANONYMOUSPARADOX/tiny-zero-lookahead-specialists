@@ -1,0 +1,29 @@
+{
+ "name": "stu765",
+ "budget": 769,
+ "weak": false,
+ "no_dagger": false,
+ "initial_frac": 1.0,
+ "train_positions": 36840,
+ "val_positions": 3160,
+ "best_epoch": 7,
+ "val_float": {
+  "agree_pct": 46.87,
+  "top3_pct": 70.25,
+  "regret_cp": 21.2,
+  "npos": 3160
+ },
+ "val_int8": {
+  "agree_pct": 46.68,
+  "top3_pct": 70.13,
+  "regret_cp": 21.2,
+  "npos": 3160
+ },
+ "seconds": 243.5,
+ "int8_path": "/home/hatch/workspace/tiny-reapply-all/chess/weights/stu765.int8",
+ "int8_bytes": 769,
+ "float_path": "/home/hatch/workspace/tiny-reapply-all/chess/weights/stu765.float",
+ "float_bytes": 3012,
+ "nparams": 753,
+ "H": 8
+}

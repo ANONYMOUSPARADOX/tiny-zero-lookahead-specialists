@@ -1,0 +1,26 @@
+{
+ "config": "s8k",
+ "out": "weights/s8k_nodagger",
+ "weak": false,
+ "train_positions": 24000,
+ "extra_positions": 0,
+ "val_positions": 2000,
+ "epochs": 35,
+ "int8_raw_bytes": 8161,
+ "scales": [
+  0.004559965584221787,
+  0.0072261395416860505,
+  0.0028182476993620863,
+  0.0031005221558368114
+ ],
+ "val_agreement_int8": 0.509,
+ "val_rmse_int8_discs": 3.7647285005456768,
+ "train_sec": 49.6,
+ "val_agreement": 0.51,
+ "val_centered_rmse_discs": 3.764838464630097,
+ "init_val_agreement": 0.2965,
+ "best_epoch": 20,
+ "param_bytes": 8165,
+ "npat": 7746,
+ "H": 9
+}

@@ -1,0 +1,11 @@
+train positions 24000 (init train 24000 + extra 0) val 2000
+[s2k] init val agreement 0.1960 centered RMSE 6.23 discs npat 1258 H 17 param_bytes 2045
+[s2k] epoch 5/35 loss 0.2441 val agreement 0.4760 centered RMSE 4.10 discs
+[s2k] epoch 10/35 loss 0.2335 val agreement 0.4890 centered RMSE 3.94 discs
+[s2k] epoch 15/35 loss 0.2299 val agreement 0.4945 centered RMSE 3.87 discs
+[s2k] epoch 20/35 loss 0.2278 val agreement 0.4970 centered RMSE 3.82 discs
+[s2k] epoch 25/35 loss 0.2267 val agreement 0.4940 centered RMSE 3.79 discs
+[s2k] epoch 30/35 loss 0.2260 val agreement 0.4960 centered RMSE 3.77 discs
+[s2k] epoch 35/35 loss 0.2257 val agreement 0.4955 centered RMSE 3.77 discs
+[s2k] best epoch 20 val agreement 0.4970 RMSE 3.82
+{"config": "s2k", "out": "weights/s2k_nodagger", "weak": false, "train_positions": 24000, "extra_positions": 0, "val_positions": 2000, "epochs": 35, "int8_raw_bytes": 2041, "scales": [0.0034930947728044406, 0.008834840744499146, 0.004532408526563269, 0.0030409358148499738], "val_agreement_int8": 0.4955, "val_rmse_int8_discs": 3.8200527087960467, "train_sec": 44.0, "val_agreement": 0.497, "val_centered_rmse_discs": 3.821002104422736, "init_val_agreement": 0.196, "best_epoch": 20, "param_bytes": 2045, "npat": 1258, "H": 17}

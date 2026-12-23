@@ -1,0 +1,52 @@
+{
+ "matches": [
+  {
+   "A": "plain",
+   "B": "teacher:5",
+   "games": 40,
+   "W": 0,
+   "D": 6,
+   "L": 34,
+   "score_pct": 7.5,
+   "avg_plies": 53.3,
+   "reasons": {
+    "checkmate": 34,
+    "threefold": 6
+   },
+   "mate_wins_A": 0,
+   "mate_losses_A": 34,
+   "draw_final_mat_A": [
+    -200,
+    330,
+    -300,
+    -100,
+    -70,
+    -110
+   ],
+   "seconds": 9.8
+  },
+  {
+   "A": "aided",
+   "B": "teacher:5",
+   "games": 40,
+   "W": 1,
+   "D": 3,
+   "L": 36,
+   "score_pct": 6.2,
+   "avg_plies": 53.5,
+   "reasons": {
+    "checkmate": 37,
+    "threefold": 3
+   },
+   "mate_wins_A": 1,
+   "mate_losses_A": 36,
+   "draw_final_mat_A": [
+    0,
+    -600,
+    -960
+   ],
+   "seconds": 10.0
+  }
+ ],
+ "tactics": {}
+}

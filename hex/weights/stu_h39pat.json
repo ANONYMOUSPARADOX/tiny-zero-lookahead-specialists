@@ -1,0 +1,52 @@
+{
+ "name": "stu_h39pat",
+ "H": 39,
+ "pat": true,
+ "residual": 0.0,
+ "param_count": 2017,
+ "int8_param_bytes": 2025,
+ "float_param_bytes": 8068,
+ "positions": 34307,
+ "val_agree": 0.6146564885496183,
+ "val_ce": 1.3616132663406488,
+ "quant_val_agree": 0.6143511450381679,
+ "quant_val_ce": 1.3598915344704199,
+ "epochs": 7,
+ "soft_alpha": 0.5,
+ "temp": 0.35,
+ "history": [
+  {
+   "epoch": 0,
+   "val_agree": 0.5933,
+   "val_ce": 1.5214,
+   "train_agree": 0.549
+  },
+  {
+   "epoch": 2,
+   "val_agree": 0.5942,
+   "val_ce": 1.4199,
+   "train_agree": 0.5847
+  },
+  {
+   "epoch": 4,
+   "val_agree": 0.6089,
+   "val_ce": 1.3733,
+   "train_agree": 0.599
+  },
+  {
+   "epoch": 6,
+   "val_agree": 0.6147,
+   "val_ce": 1.3616,
+   "train_agree": 0.603
+  }
+ ],
+ "train_seconds": 32.5,
+ "data": [
+  "data/final/init1.bin",
+  "data/final/init2.bin",
+  "data/final/init3.bin",
+  "data/final/init4.bin",
+  "data/final/dagger1.bin",
+  "data/final/dagger2.bin"
+ ]
+}

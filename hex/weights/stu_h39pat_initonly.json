@@ -1,0 +1,50 @@
+{
+ "name": "stu_h39pat_initonly",
+ "H": 39,
+ "pat": true,
+ "residual": 0.0,
+ "param_count": 2017,
+ "int8_param_bytes": 2025,
+ "float_param_bytes": 8068,
+ "positions": 27307,
+ "val_agree": 0.6101629169899146,
+ "val_ce": 1.3818123094604586,
+ "quant_val_agree": 0.6101629169899146,
+ "quant_val_ce": 1.3814829374302997,
+ "epochs": 7,
+ "soft_alpha": 0.5,
+ "temp": 0.35,
+ "history": [
+  {
+   "epoch": 0,
+   "val_agree": 0.5768,
+   "val_ce": 1.5861,
+   "train_agree": 0.537
+  },
+  {
+   "epoch": 2,
+   "val_agree": 0.5958,
+   "val_ce": 1.4482,
+   "train_agree": 0.5803
+  },
+  {
+   "epoch": 4,
+   "val_agree": 0.597,
+   "val_ce": 1.4049,
+   "train_agree": 0.5917
+  },
+  {
+   "epoch": 6,
+   "val_agree": 0.6102,
+   "val_ce": 1.3818,
+   "train_agree": 0.5978
+  }
+ ],
+ "train_seconds": 25.9,
+ "data": [
+  "data/final/init1.bin",
+  "data/final/init2.bin",
+  "data/final/init3.bin",
+  "data/final/init4.bin"
+ ]
+}

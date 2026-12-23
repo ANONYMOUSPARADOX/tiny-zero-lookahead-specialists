@@ -1,0 +1,29 @@
+{
+ "name": "stu2k_nodagger",
+ "budget": 2048,
+ "weak": false,
+ "no_dagger": true,
+ "initial_frac": 1.0,
+ "train_positions": 28840,
+ "val_positions": 3160,
+ "best_epoch": 22,
+ "val_float": {
+  "agree_pct": 47.44,
+  "top3_pct": 70.57,
+  "regret_cp": 19.3,
+  "npos": 3160
+ },
+ "val_int8": {
+  "agree_pct": 47.44,
+  "top3_pct": 70.66,
+  "regret_cp": 19.4,
+  "npos": 3160
+ },
+ "seconds": 104.7,
+ "int8_path": "/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k_nodagger.int8",
+ "int8_bytes": 2011,
+ "float_path": "/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k_nodagger.float",
+ "float_bytes": 7980,
+ "nparams": 1995,
+ "H": 35
+}

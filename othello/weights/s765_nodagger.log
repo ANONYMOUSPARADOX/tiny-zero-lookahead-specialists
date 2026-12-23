@@ -1,0 +1,8 @@
+train positions 24000 (init train 24000 + extra 0) val 2000
+[s765] init val agreement 0.2335 centered RMSE 6.06 discs npat 570 H 4 param_bytes 759
+[s765] epoch 10/35 loss 0.2479 val agreement 0.4805 centered RMSE 4.08 discs
+[s765] epoch 20/35 loss 0.2368 val agreement 0.4940 centered RMSE 3.96 discs
+[s765] epoch 30/35 loss 0.2347 val agreement 0.4945 centered RMSE 3.93 discs
+[s765] epoch 35/35 loss 0.2343 val agreement 0.4910 centered RMSE 3.92 discs
+[s765] best epoch 30 val agreement 0.4945 RMSE 3.93
+{"config": "s765", "out": "weights/s765_nodagger", "weak": false, "train_positions": 24000, "extra_positions": 0, "val_positions": 2000, "epochs": 35, "int8_raw_bytes": 755, "scales": [0.00415875404838502, 0.013167128788204644, 0.004645867610540915, 0.0056736201751889205], "val_agreement_int8": 0.4945, "val_rmse_int8_discs": 3.9302080392191368, "train_sec": 52.9, "val_agreement": 0.4945, "val_centered_rmse_discs": 3.9296204392815572, "init_val_agreement": 0.2335, "best_epoch": 30, "param_bytes": 759, "npat": 570, "H": 4}

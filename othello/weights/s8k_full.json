@@ -1,0 +1,26 @@
+{
+ "config": "s8k",
+ "out": "weights/s8k_full",
+ "weak": false,
+ "train_positions": 31000,
+ "extra_positions": 7000,
+ "val_positions": 2000,
+ "epochs": 35,
+ "int8_raw_bytes": 8161,
+ "scales": [
+  0.004810727018070972,
+  0.008470707052335965,
+  0.0038307327923812265,
+  0.0035538835319008414
+ ],
+ "val_agreement_int8": 0.5145,
+ "val_rmse_int8_discs": 3.6917300700660083,
+ "train_sec": 116.7,
+ "val_agreement": 0.513,
+ "val_centered_rmse_discs": 3.6913682039810403,
+ "init_val_agreement": 0.2965,
+ "best_epoch": 35,
+ "param_bytes": 8165,
+ "npat": 7746,
+ "H": 9
+}

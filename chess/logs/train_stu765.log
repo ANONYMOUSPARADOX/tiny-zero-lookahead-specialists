@@ -1,0 +1,64 @@
+initial 32000 pos 703414 rows
+dagger 8000 pos 225201 rows
+stu765: budget 769 H=8 weak=False train_pos=36840 val=3160
+PST argmax val: {'agree_pct': 38.64, 'regret_cp': 78.7, 'npos': 3160}
+greedy argmax val: {'agree_pct': 42.56, 'regret_cp': 88.0, 'npos': 3160}
+  ep 0 loss 2.5895 val agree 44.21% regret 25.3cp
+  ep 1 loss 2.4288 val agree 45.22% regret 23.8cp
+  ep 2 loss 2.4064 val agree 45.03% regret 23.0cp
+  ep 3 loss 2.3977 val agree 45.98% regret 21.9cp
+  ep 4 loss 2.3934 val agree 46.11% regret 22.1cp
+  ep 5 loss 2.3903 val agree 46.55% regret 21.7cp
+  ep 6 loss 2.3879 val agree 45.7% regret 21.8cp
+  ep 7 loss 2.3864 val agree 46.87% regret 21.2cp
+  ep 8 loss 2.3852 val agree 46.36% regret 21.8cp
+  ep 9 loss 2.3843 val agree 46.55% regret 21.9cp
+  ep 10 loss 2.3837 val agree 46.42% regret 21.1cp
+  ep 11 loss 2.3829 val agree 46.71% regret 21.7cp
+  ep 12 loss 2.3823 val agree 46.23% regret 21.4cp
+  ep 13 loss 2.3816 val agree 46.52% regret 21.8cp
+  ep 14 loss 2.3810 val agree 45.95% regret 21.1cp
+  ep 15 loss 2.3804 val agree 45.95% regret 21.8cp
+  ep 16 loss 2.3799 val agree 46.65% regret 21.0cp
+  ep 17 loss 2.3794 val agree 46.17% regret 21.4cp
+  ep 18 loss 2.3790 val agree 46.58% regret 21.4cp
+  ep 19 loss 2.3787 val agree 46.49% regret 21.3cp
+  ep 20 loss 2.3783 val agree 46.58% regret 20.8cp
+  ep 21 loss 2.3781 val agree 46.71% regret 21.1cp
+  ep 22 loss 2.3779 val agree 46.36% regret 21.0cp
+  ep 23 loss 2.3777 val agree 46.36% regret 21.0cp
+  ep 24 loss 2.3775 val agree 46.33% regret 20.7cp
+  ep 25 loss 2.3775 val agree 46.3% regret 20.8cp
+  ep 26 loss 2.3773 val agree 46.36% regret 20.8cp
+  ep 27 loss 2.3771 val agree 46.55% regret 20.7cp
+  ep 28 loss 2.3772 val agree 46.39% regret 20.8cp
+  ep 29 loss 2.3771 val agree 46.33% regret 20.8cp
+{
+ "name": "stu765",
+ "budget": 769,
+ "weak": false,
+ "no_dagger": false,
+ "initial_frac": 1.0,
+ "train_positions": 36840,
+ "val_positions": 3160,
+ "best_epoch": 7,
+ "val_float": {
+  "agree_pct": 46.87,
+  "top3_pct": 70.25,
+  "regret_cp": 21.2,
+  "npos": 3160
+ },
+ "val_int8": {
+  "agree_pct": 46.68,
+  "top3_pct": 70.13,
+  "regret_cp": 21.2,
+  "npos": 3160
+ },
+ "seconds": 243.5,
+ "int8_path": "/home/hatch/workspace/tiny-reapply-all/chess/weights/stu765.int8",
+ "int8_bytes": 769,
+ "float_path": "/home/hatch/workspace/tiny-reapply-all/chess/weights/stu765.float",
+ "float_bytes": 3012,
+ "nparams": 753,
+ "H": 8
+}

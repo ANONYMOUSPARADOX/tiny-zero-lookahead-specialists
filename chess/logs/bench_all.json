@@ -1,0 +1,1443 @@
+{
+ "matches": [
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu765.int8:int8",
+   "B": "base:greedy",
+   "games": 40,
+   "W": 27,
+   "D": 13,
+   "L": 0,
+   "score_pct": 83.8,
+   "elo_diff_A_minus_B": 285,
+   "avg_plies": 42.2,
+   "seconds": 8.6
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu765.int8:int8",
+   "B": "base:pst",
+   "games": 40,
+   "W": 20,
+   "D": 19,
+   "L": 1,
+   "score_pct": 73.8,
+   "elo_diff_A_minus_B": 179,
+   "avg_plies": 41.7,
+   "seconds": 8.4
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k.int8:int8",
+   "B": "base:greedy",
+   "games": 40,
+   "W": 19,
+   "D": 21,
+   "L": 0,
+   "score_pct": 73.8,
+   "elo_diff_A_minus_B": 179,
+   "avg_plies": 48.7,
+   "seconds": 9.7
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k.int8:int8",
+   "B": "base:pst",
+   "games": 40,
+   "W": 19,
+   "D": 21,
+   "L": 0,
+   "score_pct": 73.8,
+   "elo_diff_A_minus_B": 179,
+   "avg_plies": 45.0,
+   "seconds": 9.3
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu8k.int8:int8",
+   "B": "base:greedy",
+   "games": 40,
+   "W": 22,
+   "D": 18,
+   "L": 0,
+   "score_pct": 77.5,
+   "elo_diff_A_minus_B": 215,
+   "avg_plies": 47.7,
+   "seconds": 10.1
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu8k.int8:int8",
+   "B": "base:pst",
+   "games": 40,
+   "W": 21,
+   "D": 18,
+   "L": 1,
+   "score_pct": 75.0,
+   "elo_diff_A_minus_B": 191,
+   "avg_plies": 47.5,
+   "seconds": 10.6
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k_nodagger.int8:int8",
+   "B": "base:pst",
+   "games": 40,
+   "W": 19,
+   "D": 20,
+   "L": 1,
+   "score_pct": 72.5,
+   "elo_diff_A_minus_B": 168,
+   "avg_plies": 44.5,
+   "seconds": 9.4
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k_eqtotal.int8:int8",
+   "B": "base:pst",
+   "games": 40,
+   "W": 14,
+   "D": 25,
+   "L": 1,
+   "score_pct": 66.2,
+   "elo_diff_A_minus_B": 117,
+   "avg_plies": 47.3,
+   "seconds": 10.5
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k_weak.int8:int8:weak",
+   "B": "base:pst",
+   "games": 40,
+   "W": 1,
+   "D": 36,
+   "L": 3,
+   "score_pct": 47.5,
+   "elo_diff_A_minus_B": -17,
+   "avg_plies": 72.9,
+   "seconds": 13.2
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k.float:float",
+   "B": "base:pst",
+   "games": 40,
+   "W": 16,
+   "D": 23,
+   "L": 1,
+   "score_pct": 68.8,
+   "elo_diff_A_minus_B": 137,
+   "avg_plies": 45.5,
+   "seconds": 8.5
+  },
+  {
+   "A": "base:pst",
+   "B": "teacher:5",
+   "games": 40,
+   "W": 0,
+   "D": 2,
+   "L": 38,
+   "score_pct": 2.5,
+   "elo_diff_A_minus_B": -636,
+   "avg_plies": 33.9,
+   "seconds": 12.3
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k.int8:int8",
+   "B": "teacher:1",
+   "games": 40,
+   "W": 3,
+   "D": 10,
+   "L": 27,
+   "score_pct": 20.0,
+   "elo_diff_A_minus_B": -241,
+   "avg_plies": 57.6,
+   "seconds": 19.7
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k.int8:int8",
+   "B": "teacher:5",
+   "games": 40,
+   "W": 1,
+   "D": 8,
+   "L": 31,
+   "score_pct": 12.5,
+   "elo_diff_A_minus_B": -338,
+   "avg_plies": 65.5,
+   "seconds": 26.4
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu765.int8:int8",
+   "B": "teacher:5",
+   "games": 40,
+   "W": 0,
+   "D": 6,
+   "L": 34,
+   "score_pct": 7.5,
+   "elo_diff_A_minus_B": -436,
+   "avg_plies": 60.9,
+   "seconds": 23.5
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k.int8:int8",
+   "B": "teacher:50",
+   "games": 40,
+   "W": 0,
+   "D": 6,
+   "L": 34,
+   "score_pct": 7.5,
+   "elo_diff_A_minus_B": -436,
+   "avg_plies": 61.5,
+   "seconds": 35.5
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu62k.int8:int8",
+   "B": "base:greedy",
+   "games": 40,
+   "W": 29,
+   "D": 11,
+   "L": 0,
+   "score_pct": 86.2,
+   "elo_diff_A_minus_B": 319,
+   "avg_plies": 43.2,
+   "seconds": 5.8
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu62k.int8:int8",
+   "B": "base:pst",
+   "games": 40,
+   "W": 24,
+   "D": 16,
+   "L": 0,
+   "score_pct": 80.0,
+   "elo_diff_A_minus_B": 241,
+   "avg_plies": 43.1,
+   "seconds": 5.9
+  },
+  {
+   "A": "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu62k.int8:int8",
+   "B": "teacher:5",
+   "games": 40,
+   "W": 1,
+   "D": 2,
+   "L": 37,
+   "score_pct": 5.0,
+   "elo_diff_A_minus_B": -512,
+   "avg_plies": 57.6,
+   "seconds": 12.5
+  }
+ ],
+ "tactics": {
+  "base:pst": {
+   "solved": 5,
+   "of": 21,
+   "detail": [
+    {
+     "best": "a1a8",
+     "played": "h1g2",
+     "ok": false
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d7",
+     "ok": false
+    },
+    {
+     "best": "h5f7",
+     "played": "h5e5",
+     "ok": false
+    },
+    {
+     "best": "g5f7",
+     "played": "g5h7",
+     "ok": false
+    },
+    {
+     "best": "f3a8",
+     "played": "f3f7",
+     "ok": false
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "e1e8",
+     "played": "e1e5",
+     "ok": false
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d7",
+     "ok": false
+    },
+    {
+     "best": "g3f3",
+     "played": "g3f4",
+     "ok": false
+    },
+    {
+     "best": "a1a8",
+     "played": "a1g7",
+     "ok": false
+    },
+    {
+     "best": "g7h7",
+     "played": "g1f2",
+     "ok": false
+    },
+    {
+     "best": "a1a8",
+     "played": "a1g7",
+     "ok": false
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "h1h7",
+     "played": "e1e2",
+     "ok": false
+    },
+    {
+     "best": "c3d3",
+     "played": "c3d4",
+     "ok": false
+    },
+    {
+     "best": "f3e3",
+     "played": "f3e4",
+     "ok": false
+    },
+    {
+     "best": "f6e7",
+     "played": "g1f2",
+     "ok": false
+    },
+    {
+     "best": "g6g5",
+     "played": "g1f2",
+     "ok": false
+    },
+    {
+     "best": "h1e4",
+     "played": "h1e4",
+     "ok": true
+    },
+    {
+     "best": "d2d5",
+     "played": "d2d5",
+     "ok": true
+    }
+   ]
+  },
+  "base:greedy": {
+   "solved": 5,
+   "of": 21,
+   "detail": [
+    {
+     "best": "a1a8",
+     "played": "a1a3",
+     "ok": false
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d3",
+     "ok": false
+    },
+    {
+     "best": "h5f7",
+     "played": "c4f7",
+     "ok": false
+    },
+    {
+     "best": "g5f7",
+     "played": "g5h7",
+     "ok": false
+    },
+    {
+     "best": "f3a8",
+     "played": "f3f7",
+     "ok": false
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "e1e8",
+     "played": "e1c3",
+     "ok": false
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d3",
+     "ok": false
+    },
+    {
+     "best": "g3f3",
+     "played": "g3h3",
+     "ok": false
+    },
+    {
+     "best": "a1a8",
+     "played": "a1g7",
+     "ok": false
+    },
+    {
+     "best": "g7h7",
+     "played": "g1h1",
+     "ok": false
+    },
+    {
+     "best": "a1a8",
+     "played": "a1g7",
+     "ok": false
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "h1h7",
+     "played": "e1f1",
+     "ok": false
+    },
+    {
+     "best": "c3d3",
+     "played": "c3d3",
+     "ok": true
+    },
+    {
+     "best": "f3e3",
+     "played": "f3g3",
+     "ok": false
+    },
+    {
+     "best": "f6e7",
+     "played": "g1h1",
+     "ok": false
+    },
+    {
+     "best": "g6g5",
+     "played": "g1h1",
+     "ok": false
+    },
+    {
+     "best": "h1e4",
+     "played": "h1g2",
+     "ok": false
+    },
+    {
+     "best": "d2d5",
+     "played": "d2d5",
+     "ok": true
+    }
+   ]
+  },
+  "tdepth:3": {
+   "solved": 19,
+   "of": 21,
+   "detail": [
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "h5f7",
+     "played": "h5f7",
+     "ok": true
+    },
+    {
+     "best": "g5f7",
+     "played": "g5f7",
+     "ok": true
+    },
+    {
+     "best": "f3a8",
+     "played": "f3a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "e1e8",
+     "played": "e1e8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "g3f3",
+     "played": "g3f3",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "g7h7",
+     "played": "g7g8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "h1h7",
+     "played": "h1h7",
+     "ok": true
+    },
+    {
+     "best": "c3d3",
+     "played": "c3d3",
+     "ok": true
+    },
+    {
+     "best": "f3e3",
+     "played": "f3e3",
+     "ok": true
+    },
+    {
+     "best": "f6e7",
+     "played": "g1f2",
+     "ok": false
+    },
+    {
+     "best": "g6g5",
+     "played": "g6e4",
+     "ok": false
+    },
+    {
+     "best": "h1e4",
+     "played": "h1e4",
+     "ok": true
+    },
+    {
+     "best": "d2d5",
+     "played": "d2d5",
+     "ok": true
+    }
+   ]
+  },
+  "teacher:50": {
+   "solved": 20,
+   "of": 21,
+   "detail": [
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "h5f7",
+     "played": "h5f7",
+     "ok": true
+    },
+    {
+     "best": "g5f7",
+     "played": "g5f7",
+     "ok": true
+    },
+    {
+     "best": "f3a8",
+     "played": "f3a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "e1e8",
+     "played": "e1e8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "g3f3",
+     "played": "g3f3",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "g7h7",
+     "played": "g7g8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "h1h7",
+     "played": "h1h7",
+     "ok": true
+    },
+    {
+     "best": "c3d3",
+     "played": "c3d3",
+     "ok": true
+    },
+    {
+     "best": "f3e3",
+     "played": "f3e3",
+     "ok": true
+    },
+    {
+     "best": "f6e7",
+     "played": "g1f2",
+     "ok": false
+    },
+    {
+     "best": "g6g5",
+     "played": "g6g5",
+     "ok": true
+    },
+    {
+     "best": "h1e4",
+     "played": "h1e4",
+     "ok": true
+    },
+    {
+     "best": "d2d5",
+     "played": "d2d5",
+     "ok": true
+    }
+   ]
+  },
+  "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu765.int8:int8": {
+   "solved": 18,
+   "of": 21,
+   "detail": [
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "h5f7",
+     "played": "h5f7",
+     "ok": true
+    },
+    {
+     "best": "g5f7",
+     "played": "g5f7",
+     "ok": true
+    },
+    {
+     "best": "f3a8",
+     "played": "f3a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "e1e8",
+     "played": "e1e8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "g3f3",
+     "played": "g3f3",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "g7h7",
+     "played": "g7h7",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "h1h7",
+     "played": "h1h8",
+     "ok": false
+    },
+    {
+     "best": "c3d3",
+     "played": "c3d3",
+     "ok": true
+    },
+    {
+     "best": "f3e3",
+     "played": "f3e3",
+     "ok": true
+    },
+    {
+     "best": "f6e7",
+     "played": "f6g6",
+     "ok": false
+    },
+    {
+     "best": "g6g5",
+     "played": "g6f6",
+     "ok": false
+    },
+    {
+     "best": "h1e4",
+     "played": "h1e4",
+     "ok": true
+    },
+    {
+     "best": "d2d5",
+     "played": "d2d5",
+     "ok": true
+    }
+   ]
+  },
+  "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k.int8:int8": {
+   "solved": 17,
+   "of": 21,
+   "detail": [
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "h5f7",
+     "played": "h5f7",
+     "ok": true
+    },
+    {
+     "best": "g5f7",
+     "played": "g5f7",
+     "ok": true
+    },
+    {
+     "best": "f3a8",
+     "played": "f3a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "e1e8",
+     "played": "e1e8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "g3f3",
+     "played": "g3f3",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "g7h7",
+     "played": "g7g8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "h1h7",
+     "played": "h1h8",
+     "ok": false
+    },
+    {
+     "best": "c3d3",
+     "played": "c3d3",
+     "ok": true
+    },
+    {
+     "best": "f3e3",
+     "played": "f3e3",
+     "ok": true
+    },
+    {
+     "best": "f6e7",
+     "played": "f6g6",
+     "ok": false
+    },
+    {
+     "best": "g6g5",
+     "played": "g6f6",
+     "ok": false
+    },
+    {
+     "best": "h1e4",
+     "played": "h1d5",
+     "ok": false
+    },
+    {
+     "best": "d2d5",
+     "played": "d2d5",
+     "ok": true
+    }
+   ]
+  },
+  "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu8k.int8:int8": {
+   "solved": 17,
+   "of": 21,
+   "detail": [
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "h5f7",
+     "played": "h5f7",
+     "ok": true
+    },
+    {
+     "best": "g5f7",
+     "played": "g5f7",
+     "ok": true
+    },
+    {
+     "best": "f3a8",
+     "played": "f3a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "e1e8",
+     "played": "e1e8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "g3f3",
+     "played": "g3f3",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "g7h7",
+     "played": "g7g8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "h1h7",
+     "played": "h1h8",
+     "ok": false
+    },
+    {
+     "best": "c3d3",
+     "played": "c3d3",
+     "ok": true
+    },
+    {
+     "best": "f3e3",
+     "played": "f3e3",
+     "ok": true
+    },
+    {
+     "best": "f6e7",
+     "played": "g1f2",
+     "ok": false
+    },
+    {
+     "best": "g6g5",
+     "played": "g6e8",
+     "ok": false
+    },
+    {
+     "best": "h1e4",
+     "played": "h1d5",
+     "ok": false
+    },
+    {
+     "best": "d2d5",
+     "played": "d2d5",
+     "ok": true
+    }
+   ]
+  },
+  "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu62k.int8:int8": {
+   "solved": 17,
+   "of": 21,
+   "detail": [
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "h5f7",
+     "played": "h5f7",
+     "ok": true
+    },
+    {
+     "best": "g5f7",
+     "played": "g5f7",
+     "ok": true
+    },
+    {
+     "best": "f3a8",
+     "played": "f3a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "e1e8",
+     "played": "e1e8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "g3f3",
+     "played": "g3f3",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "g7h7",
+     "played": "g7h7",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "h1h7",
+     "played": "h1h8",
+     "ok": false
+    },
+    {
+     "best": "c3d3",
+     "played": "c3d3",
+     "ok": true
+    },
+    {
+     "best": "f3e3",
+     "played": "f3e3",
+     "ok": true
+    },
+    {
+     "best": "f6e7",
+     "played": "f6g6",
+     "ok": false
+    },
+    {
+     "best": "g6g5",
+     "played": "g6f6",
+     "ok": false
+    },
+    {
+     "best": "h1e4",
+     "played": "h1d5",
+     "ok": false
+    },
+    {
+     "best": "d2d5",
+     "played": "d2d5",
+     "ok": true
+    }
+   ]
+  },
+  "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k_nodagger.int8:int8": {
+   "solved": 17,
+   "of": 21,
+   "detail": [
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "h5f7",
+     "played": "h5f7",
+     "ok": true
+    },
+    {
+     "best": "g5f7",
+     "played": "g5f7",
+     "ok": true
+    },
+    {
+     "best": "f3a8",
+     "played": "f3a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "e1e8",
+     "played": "e1e8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "g3f3",
+     "played": "g3f3",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "g7h7",
+     "played": "g7g8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "h1h7",
+     "played": "h1h8",
+     "ok": false
+    },
+    {
+     "best": "c3d3",
+     "played": "c3d3",
+     "ok": true
+    },
+    {
+     "best": "f3e3",
+     "played": "f3e3",
+     "ok": true
+    },
+    {
+     "best": "f6e7",
+     "played": "f6g6",
+     "ok": false
+    },
+    {
+     "best": "g6g5",
+     "played": "g6f6",
+     "ok": false
+    },
+    {
+     "best": "h1e4",
+     "played": "h1d5",
+     "ok": false
+    },
+    {
+     "best": "d2d5",
+     "played": "d2d5",
+     "ok": true
+    }
+   ]
+  },
+  "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k_weak.int8:int8:weak": {
+   "solved": 11,
+   "of": 21,
+   "detail": [
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "h5f7",
+     "played": "c4f7",
+     "ok": false
+    },
+    {
+     "best": "g5f7",
+     "played": "g5h7",
+     "ok": false
+    },
+    {
+     "best": "f3a8",
+     "played": "f3f7",
+     "ok": false
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "e1e8",
+     "played": "e1e8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "g3f3",
+     "played": "g3h3",
+     "ok": false
+    },
+    {
+     "best": "a1a8",
+     "played": "a1g7",
+     "ok": false
+    },
+    {
+     "best": "g7h7",
+     "played": "g7h7",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1g7",
+     "ok": false
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "h1h7",
+     "played": "h1h8",
+     "ok": false
+    },
+    {
+     "best": "c3d3",
+     "played": "c3d3",
+     "ok": true
+    },
+    {
+     "best": "f3e3",
+     "played": "f3e3",
+     "ok": true
+    },
+    {
+     "best": "f6e7",
+     "played": "f6h8",
+     "ok": false
+    },
+    {
+     "best": "g6g5",
+     "played": "g6h7",
+     "ok": false
+    },
+    {
+     "best": "h1e4",
+     "played": "h1f3",
+     "ok": false
+    },
+    {
+     "best": "d2d5",
+     "played": "d2d5",
+     "ok": true
+    }
+   ]
+  },
+  "stu:/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k.float:float": {
+   "solved": 17,
+   "of": 21,
+   "detail": [
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "h5f7",
+     "played": "h5f7",
+     "ok": true
+    },
+    {
+     "best": "g5f7",
+     "played": "g5f7",
+     "ok": true
+    },
+    {
+     "best": "f3a8",
+     "played": "f3a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "e1e8",
+     "played": "e1e8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "g3f3",
+     "played": "g3f3",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "g7h7",
+     "played": "g7g8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "h1h7",
+     "played": "h1h8",
+     "ok": false
+    },
+    {
+     "best": "c3d3",
+     "played": "c3d3",
+     "ok": true
+    },
+    {
+     "best": "f3e3",
+     "played": "f3e3",
+     "ok": true
+    },
+    {
+     "best": "f6e7",
+     "played": "f6e5",
+     "ok": false
+    },
+    {
+     "best": "g6g5",
+     "played": "g6f6",
+     "ok": false
+    },
+    {
+     "best": "h1e4",
+     "played": "h1d5",
+     "ok": false
+    },
+    {
+     "best": "d2d5",
+     "played": "d2d5",
+     "ok": true
+    }
+   ]
+  }
+ }
+}

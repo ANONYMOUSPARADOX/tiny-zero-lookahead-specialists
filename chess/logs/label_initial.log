@@ -1,0 +1,7 @@
+  32000 data/initial.fen
+   8001 data/initial.shard00.fen
+   7967 data/initial.shard01.fen
+   7995 data/initial.shard02.fen
+   8037 data/initial.shard03.fen
+  64000 total
+-rw-rw---- 1 root root 8011776 Dec 23 04:38 data/initial.bin

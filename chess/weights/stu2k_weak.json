@@ -1,0 +1,29 @@
+{
+ "name": "stu2k_weak",
+ "budget": 2048,
+ "weak": true,
+ "no_dagger": false,
+ "initial_frac": 1.0,
+ "train_positions": 36840,
+ "val_positions": 3160,
+ "best_epoch": 14,
+ "val_float": {
+  "agree_pct": 33.89,
+  "top3_pct": 59.65,
+  "regret_cp": 83.5,
+  "npos": 3160
+ },
+ "val_int8": {
+  "agree_pct": 34.21,
+  "top3_pct": 60.06,
+  "regret_cp": 83.5,
+  "npos": 3160
+ },
+ "seconds": 242.7,
+ "int8_path": "/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k_weak.int8",
+ "int8_bytes": 2041,
+ "float_path": "/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k_weak.float",
+ "float_bytes": 8100,
+ "nparams": 2025,
+ "H": 253
+}

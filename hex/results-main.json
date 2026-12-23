@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-23",
+  "protocol": "9x9 Hex, color-swapped pairs, random 4-ply openings, harness seed 12345, 40 games per headline pairing unless noted",
+  "rave_sanity": {"rave750_vs_uct750": "20-0 (20g, rechecked)", "step1": "40-0 at 250 and 750"},
+  "ladder": [
+    {"engine": "tiny0 (Step 1)", "param_bytes": 0, "vs_rave250": "35-5", "vs_rave750": "15-25", "vs_rave2000": "14-26"},
+    {"engine": "struct (new hand eval)", "param_bytes": "22 scalars, 0 learned", "vs_rave250": "39-1", "vs_rave750": "27-13", "vs_rave2000": "30-10", "vs_tiny0": "37-3", "fresh_seed_rave750": "27-13 seed 999331"},
+    {"engine": "student H9+pattern", "param_bytes": 765, "vs_rave750": "28-12", "vs_rave2000": "21-19", "vs_tiny0": "17-3 (20g)", "teacher_agreement_pct": 58.8},
+    {"engine": "student H39+pattern", "param_bytes": 2025, "vs_rave750": "32-8", "vs_rave2000": "29-11", "vs_tiny0": "34-6", "teacher_agreement_pct": 61.5},
+    {"engine": "student H186+pattern", "param_bytes": 8199, "vs_rave750": "33-7", "vs_rave2000": "26-14", "vs_tiny0": "16-4 (20g)", "teacher_agreement_pct": 63.1},
+    {"engine": "teacher tinyS depth4 (search reference)", "param_bytes": 0, "vs_rave250": "39-1", "vs_rave750": "37-3", "vs_rave2000": "37-3"}
+  ],
+  "effects": {
+    "dagger_2kb_vs_rave750": "28-12 before, 32-8 after (also more data)",
+    "int8_quantization": "effectively free, identical 32-8 record",
+    "struct_biggest_term": "double-threat/near-terminal, removal 27-13 to 22-18 vs rave750",
+    "weight_tuning": "overfit, rejected on fresh seeds"
+  },
+  "verdict": "Zero-lookahead now wins at all rollout levels at 765B and with 0 learned params, about 70-80 percent vs verified RAVE. Shaun 60-0 at 769B not reproduced."
+}

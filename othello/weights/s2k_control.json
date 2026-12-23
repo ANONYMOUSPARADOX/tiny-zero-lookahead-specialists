@@ -1,0 +1,26 @@
+{
+ "config": "s2k",
+ "out": "weights/s2k_control",
+ "weak": false,
+ "train_positions": 31000,
+ "extra_positions": 7000,
+ "val_positions": 2000,
+ "epochs": 35,
+ "int8_raw_bytes": 2041,
+ "scales": [
+  0.004120374758412519,
+  0.01189575232858733,
+  0.005721768056313823,
+  0.0037905149103149654
+ ],
+ "val_agreement_int8": 0.5035,
+ "val_rmse_int8_discs": 3.725577184708928,
+ "train_sec": 143.5,
+ "val_agreement": 0.5005,
+ "val_centered_rmse_discs": 3.7233167632112334,
+ "init_val_agreement": 0.196,
+ "best_epoch": 30,
+ "param_bytes": 2045,
+ "npat": 1258,
+ "H": 17
+}

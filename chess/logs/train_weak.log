@@ -1,0 +1,54 @@
+initial 32000 pos 703414 rows
+dagger 8000 pos 225201 rows
+stu2k_weak: budget 2048 H=253 weak=True train_pos=36840 val=3160
+PST argmax val: {'agree_pct': 38.64, 'regret_cp': 78.7, 'npos': 3160}
+greedy argmax val: {'agree_pct': 42.56, 'regret_cp': 88.0, 'npos': 3160}
+  ep 0 loss 2.8674 val agree 32.91% regret 83.8cp
+  ep 1 loss 2.8615 val agree 32.69% regret 85.0cp
+  ep 2 loss 2.8624 val agree 32.25% regret 88.6cp
+  ep 3 loss 2.8604 val agree 32.47% regret 86.8cp
+  ep 4 loss 2.8611 val agree 31.93% regret 89.4cp
+  ep 5 loss 2.8603 val agree 32.85% regret 85.4cp
+  ep 6 loss 2.8598 val agree 32.75% regret 84.6cp
+  ep 7 loss 2.8597 val agree 31.39% regret 91.5cp
+  ep 8 loss 2.8610 val agree 32.69% regret 85.5cp
+  ep 9 loss 2.8590 val agree 33.2% regret 83.8cp
+  ep 10 loss 2.8584 val agree 32.69% regret 89.5cp
+  ep 11 loss 2.8588 val agree 32.15% regret 87.0cp
+  ep 12 loss 2.8583 val agree 32.53% regret 86.0cp
+  ep 13 loss 2.8579 val agree 32.31% regret 87.2cp
+  ep 14 loss 2.8578 val agree 33.89% regret 83.5cp
+  ep 15 loss 2.8575 val agree 33.23% regret 83.6cp
+  ep 16 loss 2.8574 val agree 32.56% regret 85.9cp
+  ep 17 loss 2.8573 val agree 32.5% regret 86.7cp
+  ep 18 loss 2.8573 val agree 32.59% regret 85.2cp
+  ep 19 loss 2.8570 val agree 32.78% regret 85.8cp
+{
+ "name": "stu2k_weak",
+ "budget": 2048,
+ "weak": true,
+ "no_dagger": false,
+ "initial_frac": 1.0,
+ "train_positions": 36840,
+ "val_positions": 3160,
+ "best_epoch": 14,
+ "val_float": {
+  "agree_pct": 33.89,
+  "top3_pct": 59.65,
+  "regret_cp": 83.5,
+  "npos": 3160
+ },
+ "val_int8": {
+  "agree_pct": 34.21,
+  "top3_pct": 60.06,
+  "regret_cp": 83.5,
+  "npos": 3160
+ },
+ "seconds": 242.7,
+ "int8_path": "/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k_weak.int8",
+ "int8_bytes": 2041,
+ "float_path": "/home/hatch/workspace/tiny-reapply-all/chess/weights/stu2k_weak.float",
+ "float_bytes": 8100,
+ "nparams": 2025,
+ "H": 253
+}

@@ -1,0 +1,26 @@
+{
+ "config": "s765",
+ "out": "weights/s765_nodagger",
+ "weak": false,
+ "train_positions": 24000,
+ "extra_positions": 0,
+ "val_positions": 2000,
+ "epochs": 35,
+ "int8_raw_bytes": 755,
+ "scales": [
+  0.00415875404838502,
+  0.013167128788204644,
+  0.004645867610540915,
+  0.0056736201751889205
+ ],
+ "val_agreement_int8": 0.4945,
+ "val_rmse_int8_discs": 3.9302080392191368,
+ "train_sec": 52.9,
+ "val_agreement": 0.4945,
+ "val_centered_rmse_discs": 3.9296204392815572,
+ "init_val_agreement": 0.2335,
+ "best_epoch": 30,
+ "param_bytes": 759,
+ "npat": 570,
+ "H": 4
+}

@@ -1,0 +1,26 @@
+{
+ "config": "s62k",
+ "out": "weights/s62k_full",
+ "weak": false,
+ "train_positions": 31000,
+ "extra_positions": 7000,
+ "val_positions": 2000,
+ "epochs": 35,
+ "int8_raw_bytes": 62408,
+ "scales": [
+  0.0047416339709064155,
+  0.0069456879548200475,
+  0.002655634260553075,
+  0.005485290148126798
+ ],
+ "val_agreement_int8": 0.5055,
+ "val_rmse_int8_discs": 3.738514330354144,
+ "train_sec": 85.2,
+ "val_agreement": 0.5075,
+ "val_centered_rmse_discs": 3.7378509693304105,
+ "init_val_agreement": 0.284,
+ "best_epoch": 15,
+ "param_bytes": 62412,
+ "npat": 62315,
+ "H": 2
+}

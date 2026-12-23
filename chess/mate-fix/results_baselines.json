@@ -1,0 +1,332 @@
+{
+ "matches": [
+  {
+   "A": "plain",
+   "B": "base:greedy",
+   "games": 40,
+   "W": 27,
+   "D": 13,
+   "L": 0,
+   "score_pct": 83.8,
+   "avg_plies": 42.2,
+   "reasons": {
+    "checkmate": 27,
+    "threefold": 13
+   },
+   "mate_wins_A": 27,
+   "mate_losses_A": 0,
+   "draw_final_mat_A": [
+    2550,
+    2230,
+    3170,
+    2850,
+    1950,
+    2200,
+    900,
+    2950,
+    1600,
+    2250,
+    2320,
+    1130,
+    1390
+   ],
+   "seconds": 3.0
+  },
+  {
+   "A": "plain",
+   "B": "base:pst",
+   "games": 40,
+   "W": 20,
+   "D": 19,
+   "L": 1,
+   "score_pct": 73.8,
+   "avg_plies": 41.7,
+   "reasons": {
+    "checkmate": 21,
+    "threefold": 19
+   },
+   "mate_wins_A": 20,
+   "mate_losses_A": 1,
+   "draw_final_mat_A": [
+    2000,
+    2630,
+    2130,
+    2520,
+    2660,
+    1660,
+    2860,
+    800,
+    820,
+    2250,
+    690,
+    1850,
+    1540,
+    2130,
+    1730,
+    520,
+    2430,
+    2000,
+    2020
+   ],
+   "seconds": 2.8
+  },
+  {
+   "A": "aided",
+   "B": "base:greedy",
+   "games": 40,
+   "W": 40,
+   "D": 0,
+   "L": 0,
+   "score_pct": 100.0,
+   "avg_plies": 42.4,
+   "reasons": {
+    "checkmate": 40
+   },
+   "mate_wins_A": 40,
+   "mate_losses_A": 0,
+   "draw_final_mat_A": [],
+   "seconds": 5.6
+  },
+  {
+   "A": "aided",
+   "B": "base:pst",
+   "games": 40,
+   "W": 40,
+   "D": 0,
+   "L": 0,
+   "score_pct": 100.0,
+   "avg_plies": 42.1,
+   "reasons": {
+    "checkmate": 40
+   },
+   "mate_wins_A": 40,
+   "mate_losses_A": 0,
+   "draw_final_mat_A": [],
+   "seconds": 5.2
+  }
+ ],
+ "tactics": {
+  "plain": {
+   "solved": 18,
+   "of": 21,
+   "detail": [
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "h5f7",
+     "played": "h5f7",
+     "ok": true
+    },
+    {
+     "best": "g5f7",
+     "played": "g5f7",
+     "ok": true
+    },
+    {
+     "best": "f3a8",
+     "played": "f3a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "e1e8",
+     "played": "e1e8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "g3f3",
+     "played": "g3f3",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "g7h7",
+     "played": "g7h7",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "h1h7",
+     "played": "h1h8",
+     "ok": false
+    },
+    {
+     "best": "c3d3",
+     "played": "c3d3",
+     "ok": true
+    },
+    {
+     "best": "f3e3",
+     "played": "f3e3",
+     "ok": true
+    },
+    {
+     "best": "f6e7",
+     "played": "f6g6",
+     "ok": false
+    },
+    {
+     "best": "g6g5",
+     "played": "g6f6",
+     "ok": false
+    },
+    {
+     "best": "h1e4",
+     "played": "h1e4",
+     "ok": true
+    },
+    {
+     "best": "d2d5",
+     "played": "d2d5",
+     "ok": true
+    }
+   ]
+  },
+  "aided": {
+   "solved": 18,
+   "of": 21,
+   "detail": [
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "h5f7",
+     "played": "h5f7",
+     "ok": true
+    },
+    {
+     "best": "g5f7",
+     "played": "g5f7",
+     "ok": true
+    },
+    {
+     "best": "f3a8",
+     "played": "f3a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "e1e8",
+     "played": "e1e8",
+     "ok": true
+    },
+    {
+     "best": "d1d8",
+     "played": "d1d8",
+     "ok": true
+    },
+    {
+     "best": "g3f3",
+     "played": "g3f3",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "g7h7",
+     "played": "g7h7",
+     "ok": true
+    },
+    {
+     "best": "a1a8",
+     "played": "a1a8",
+     "ok": true
+    },
+    {
+     "best": "c1c8",
+     "played": "c1c8",
+     "ok": true
+    },
+    {
+     "best": "h1h7",
+     "played": "h1h8",
+     "ok": false
+    },
+    {
+     "best": "c3d3",
+     "played": "c3d3",
+     "ok": true
+    },
+    {
+     "best": "f3e3",
+     "played": "f3e3",
+     "ok": true
+    },
+    {
+     "best": "f6e7",
+     "played": "g1g2",
+     "ok": false
+    },
+    {
+     "best": "g6g5",
+     "played": "g6f6",
+     "ok": false
+    },
+    {
+     "best": "h1e4",
+     "played": "h1e4",
+     "ok": true
+    },
+    {
+     "best": "d2d5",
+     "played": "d2d5",
+     "ok": true
+    }
+   ]
+  }
+ }
+}

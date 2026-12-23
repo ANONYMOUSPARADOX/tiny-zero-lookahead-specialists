@@ -1,0 +1,52 @@
+{
+ "name": "stu_h186pat",
+ "H": 186,
+ "pat": true,
+ "residual": 0.0,
+ "param_count": 8191,
+ "int8_param_bytes": 8199,
+ "float_param_bytes": 32764,
+ "positions": 34307,
+ "val_agree": 0.6305343511450382,
+ "val_ce": 1.3025123002146946,
+ "quant_val_agree": 0.6302290076335878,
+ "quant_val_ce": 1.302523854961832,
+ "epochs": 7,
+ "soft_alpha": 0.5,
+ "temp": 0.35,
+ "history": [
+  {
+   "epoch": 0,
+   "val_agree": 0.5982,
+   "val_ce": 1.466,
+   "train_agree": 0.5787
+  },
+  {
+   "epoch": 2,
+   "val_agree": 0.6144,
+   "val_ce": 1.3617,
+   "train_agree": 0.6052
+  },
+  {
+   "epoch": 4,
+   "val_agree": 0.6253,
+   "val_ce": 1.3308,
+   "train_agree": 0.6168
+  },
+  {
+   "epoch": 6,
+   "val_agree": 0.6305,
+   "val_ce": 1.3025,
+   "train_agree": 0.6218
+  }
+ ],
+ "train_seconds": 192.4,
+ "data": [
+  "data/final/init1.bin",
+  "data/final/init2.bin",
+  "data/final/init3.bin",
+  "data/final/init4.bin",
+  "data/final/dagger1.bin",
+  "data/final/dagger2.bin"
+ ]
+}

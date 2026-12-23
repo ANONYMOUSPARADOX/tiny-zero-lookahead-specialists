@@ -1,0 +1,1 @@
+{"scale":13,"param_bytes":62435,"file_bytes":62437,"clipped":4,"maxabs_w":11.037,"float_holdout_rmse":20.821,"quant_holdout_rmse":20.762,"float_holdout_mae":16.412,"quant_holdout_mae":16.361,"float_signacc":0.7012,"quant_signacc":0.7017,"out":"params.bin"}

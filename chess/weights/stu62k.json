@@ -1,0 +1,29 @@
+{
+ "name": "stu62k",
+ "budget": 62000,
+ "weak": false,
+ "no_dagger": false,
+ "initial_frac": 1.0,
+ "train_positions": 36840,
+ "val_positions": 3160,
+ "best_epoch": 0,
+ "val_float": {
+  "agree_pct": 47.06,
+  "top3_pct": 69.94,
+  "regret_cp": 20.4,
+  "npos": 3160
+ },
+ "val_int8": {
+  "agree_pct": 46.71,
+  "top3_pct": 70.0,
+  "regret_cp": 20.5,
+  "npos": 3160
+ },
+ "seconds": 944.3,
+ "int8_path": "/home/hatch/workspace/tiny-reapply-all/chess/weights/stu62k.int8",
+ "int8_bytes": 61995,
+ "float_path": "/home/hatch/workspace/tiny-reapply-all/chess/weights/stu62k.float",
+ "float_bytes": 247916,
+ "nparams": 61979,
+ "H": 1339
+}

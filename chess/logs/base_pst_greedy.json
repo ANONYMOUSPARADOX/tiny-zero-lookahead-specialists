@@ -1,0 +1,17 @@
+{
+ "matches": [
+  {
+   "A": "base:pst",
+   "B": "base:greedy",
+   "games": 40,
+   "W": 2,
+   "D": 36,
+   "L": 2,
+   "score_pct": 50.0,
+   "elo_diff_A_minus_B": 0,
+   "avg_plies": 79.7,
+   "seconds": 17.8
+  }
+ ],
+ "tactics": {}
+}
