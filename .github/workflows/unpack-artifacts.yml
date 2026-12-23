@@ -1,0 +1,50 @@
+name: Unpack artifacts
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - artifact-pack.zip
+      - .github/workflows/unpack-artifacts.yml
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack artifact pack
+        run: |
+          set -eux
+          rm -rf _unpack
+          mkdir -p _unpack
+          unzip -o artifact-pack.zip -d _unpack
+          find _unpack -maxdepth 3 -type d | sort
+          SRC=_unpack
+          if [ -d _unpack/artifact-pack ]; then SRC=_unpack/artifact-pack; fi
+          for d in hex othello chess curriculum; do
+            if [ -d "$SRC/$d" ]; then
+              rm -rf "$d"
+              cp -R "$SRC/$d" "$d"
+            else
+              echo "Missing $SRC/$d"
+            fi
+          done
+          PAPER=$(find _unpack -name paper-v8.pdf | head -n 1 || true)
+          if [ -n "$PAPER" ]; then cp "$PAPER" paper-v8.pdf; fi
+          rm -rf _unpack
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for d in hex othello chess curriculum; do
+            if [ -e "$d" ]; then git add -A "$d"; fi
+          done
+          if [ -e paper-v8.pdf ]; then git add paper-v8.pdf; fi
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "Unpack artifact folders"
+          git push
